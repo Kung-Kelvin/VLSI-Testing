@@ -24,11 +24,11 @@ python3 ../3_stuck_at_fault_simulator data.nogit/c17.bench data.nogit/c17.tests
 | c880 | 60 | 60 | 60 | 26 | 26 | 26 | 
 | c432 | 36 | 36 | 36 | 7 | 7 | 7 | 
 | c1355 | 41 | 41 | 41 | 32 | 32 | 32 | 
-| c7552 | 207 | 207 | $${\color{red}208}$$ | 108 | 108 | $${\color{red}107}$$ | 
+| c7552 | 207 | 207 | <span style="color:red">208</span> | 108 | 108 | <span style="color:red">107</span> | 
 | c17 | 5 | 5 | 5 | 2 | 2 | 2 | 
 | c3540 | 50 | 50 | 50 | 22 | 22 | 22 | 
 | c6288 | 32 | 32 | 32 | 32 | 32 | 32 | 
-| c2670 | 233 | 233 | $${\color{red}309}$$ | 140 | 140 | $${\color{red}64}$$ | 
+| c2670 | 233 | 233 | <span style="color:red">309</span> | 140 | 140 | <span style="color:red">64</span>| 
 | c5315 | 178 | 178 | 178 | 123 | 123 | 123 | 
 | c1908 | 33 | 33 | 33 | 25 | 25 | 25 | 
 | c499 | 41 | 41 | 41 | 32 | 32 | 32 | 
@@ -118,4 +118,14 @@ Please provide:
 2. Real-world precedents or commercial equivalents (e.g., Critical Area-based ATPG).
 3. Key theoretical pros and cons (e.g., how prioritizing high-weight faults affects test pattern compaction versus missing random "low-weight" structural defects).
 4. Suggestions for standard metrics used in literature to prove or disprove the efficacy of such a weighted approach over standard random or uniform ATPG.
+```
+## Terminal commands
+run inside `~/Desktop/VLSI-Testing/simulation/fsim`
+to generate custom test patterns
+```bash
+uv run generate_vectors.py --circuit --faults --max-vectors int
+```
+To run simulations
+```bash
+uv run main.py --circuit -p --test patterns
 ```
