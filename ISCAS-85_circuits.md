@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 |C432|[benchfile](./fsim-contest.github/fsim-contest.github/data.nogit/c432.bench)|27-channel interrupt controller|[bus](./ISCAS-85_circuits.md#c432)|[information](https://tumbleweed.nu/r/iscas.restore/doc/trunk/c432.html)|
 |c499/c1355|[c499 benchfile](./fsim-contest.github/fsim-contest.github/data.nogit/c499.bench)<br>[c1355 benchfile](./fsim-contest.github/fsim-contest.github/data.nogit/c1355.bench)|32-Bit Single-Error-Correcting Circuit|[bus](./ISCAS-85_circuits.md#c499)|[information](https://tumbleweed.nu/r/iscas.restore/doc/trunk/c499.html)|
-|c880|[c880 benchfile](./fsim-contest.github/fsim-contest.github/data.nogit/c880.bench)|8-bit ALU|[bus](./ISCAS-85_circuits.md#c88)|[information](https://tumbleweed.nu/r/iscas.restore/doc/trunk/c880.html)|
+|c880|[c880 benchfile](./fsim-contest.github/fsim-contest.github/data.nogit/c880.bench)|8-bit ALU|[bus](./ISCAS-85_circuits.md#c880)|[information](https://tumbleweed.nu/r/iscas.restore/doc/trunk/c880.html)|
 |c1908|[c1908 benchfile](./fsim-contest.github/fsim-contest.github/data.nogit/c1908.bench)|16-bit single-error-correcting and double-error-detecting (SEC/DED) circuit|[bus](./ISCAS-85_circuits.md#c1908)|[information](https://tumbleweed.nu/r/iscas.restore/doc/trunk/c1908/c1908.html)|
 |c2670|[c2670 benchfile](./fsim-contest.github/fsim-contest.github/data.nogit/c2670.bench)|12-bit ALU and controller|[bus](./ISCAS-85_circuits.md#c2670)|[information](https://tumbleweed.nu/r/iscas.restore/doc/trunk/c2670/c2670.html)|
 |c3540|[c3540 benchfile](./fsim-contest.github/fsim-contest.github/data.nogit/c3540.bench)|8-bit ALU|[bus](./ISCAS-85_circuits.md#c3540)|[information](https://tumbleweed.nu/r/iscas.restore/doc/trunk/c3540/c3540.html)
@@ -11,6 +11,14 @@
 |c6288|[c6288 benchfile](./fsim-contest.github/fsim-contest.github/data.nogit/c6288.bench)|16x16 multiplier|[bus](./ISCAS-85_circuits.md#c6288)|[information](https://tumbleweed.nu/r/iscas.restore/doc/trunk/c6288.html)
 |c7552|[c7552 benchfile](./fsim-contest.github/fsim-contest.github/data.nogit/c7552.bench)|32-bit adder/comparator|[bus](./ISCAS-85_circuits.md#c6288)|[information](https://tumbleweed.nu/r/iscas.restore/doc/trunk/c7552/c7552.html)
 
+## Funcional metrics 
+|Circuit type|Intended functionality|Functional metric(s)|value|
+|---|---|---|---|
+|Arithmetic-Logic Unit (ALU)|Perform arithmetic and logical operations correctly|<ul><li>operation coverage</li><li>operand coverage</li><li>output correctness</li><li>flag correctness</li></ul>|
+|Single error correcting and double error detection (SEC/DED)|the ability to detect and correct errors unders specific fault conditions|<ul><li>Single-error correction rate</li><li>double-error detection rate</li><li>miscorrection rate</li></ul>|
+|multiplier|by arithmetic correctness|<ul><li>Arithmetic mismatch rate</li><li>operand-space coverage</li><li>error magnitude</li></ul>|
+|memory|by the ability to store, retrieve and preserve data correctly|<ul><li>Read/write correctness</li><li>Retention</li><li>address coverage</li><li>data-pattern coverage</li></ul>|
+|AI accelerators|Effect on the inference output|<ul><li>Accuracy drop</li><li>top-1 flip rate</li><li>output deviation</li></ul>|
 ## Bus translations
 ### C432
 |I/O Bus|Function|ISCAS-85 Netlist numbers|

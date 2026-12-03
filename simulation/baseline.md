@@ -25,7 +25,7 @@ C in|Carry in|261|
 C8|Carry out|866
 
 ## Simulations results
-$$\text{fsim  performance} = \frac{gates *faults *patters}{seconds}$$
+$$\text{fsim  performance} = \frac{gates *faults *patterns}{seconds}$$
 ### Case 1 (fsim baseline)
 ```
 # 0000000.589 W Cuda unavailable. Falling back to pure Python.
